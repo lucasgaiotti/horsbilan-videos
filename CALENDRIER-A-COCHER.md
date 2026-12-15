@@ -21,7 +21,7 @@ Hypothèse : 7 % par an, rendement non garanti. Contenu éducatif, pas un consei
 
 ---
 
-## ☐ Jeu 17/12 — V2 Inflation  (`semaine-1/V2-Inflation.mp4`)
+## ☐ Mer 16/12 à 20h (au lieu du jeu 17/12) — V2 Inflation  (`semaine-1/V2-Inflation.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
