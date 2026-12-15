@@ -14,7 +14,7 @@
 | Vidéo | Vues | % vue complète | Partages | Notes |
 |---|---|---|---|---|
 
-## Calendrier programmé (TikTok, via Metricool, 10h00 Europe/Paris, créneau le plus fort selon Metricool)
+## Calendrier programmé (TikTok, via Metricool, 20h00 Europe/Paris (choix de Lucas ; Metricool donnait 10h comme créneau le plus fort, à comparer avec les stats))
 | Date | Vidéo |
 |---|---|
 | Mer 16/12 | V1 Intérêts composés |
