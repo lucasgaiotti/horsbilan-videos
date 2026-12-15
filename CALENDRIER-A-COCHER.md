@@ -1,6 +1,6 @@
 # Calendrier de publication — Semaine 1 (HorsBilan)
 
-Publication à **20h00** chaque jour. À chaque fois : cocher « contenu généré par IA » (voix de synthèse) sur TikTok et Instagram.
+Publication à **20h00** chaque jour, du 15 au 21 décembre. À chaque fois : cocher « contenu généré par IA » (voix de synthèse) sur TikTok et Instagram.
 Fichiers : dossier `semaine-1/` du dépôt horsbilan-videos.
 
 ---
@@ -37,7 +37,7 @@ Hypothèse : inflation de 2 % constante. Contenu éducatif, pas un conseil en in
 
 ---
 
-## ☐ Ven 18/12 — V3 Règle de 72  (`semaine-1/V3-Regle72.mp4`)
+## ☐ Jeu 17/12 (au lieu du ven 18/12) — V3 Règle de 72  (`semaine-1/V3-Regle72.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
@@ -53,7 +53,7 @@ Prends 72 et divise par le taux annuel. À 7 %, ça prend environ 10 ans.
 
 ---
 
-## ☐ Sam 19/12 — V4 Frais cachés  (`semaine-1/V4-Frais.mp4`)
+## ☐ Ven 18/12 (au lieu du sam 19/12) — V4 Frais cachés  (`semaine-1/V4-Frais.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
@@ -69,7 +69,7 @@ Sur 200 €/mois pendant 30 ans : environ 244 000 € sans frais, 201 000 € av
 
 ---
 
-## ☐ Dim 20/12 — V5 Comment ChatGPT écrit  (`semaine-1/V5-IA-Prediction.mp4`)
+## ☐ Sam 19/12 (au lieu du dim 20/12) — V5 Comment ChatGPT écrit  (`semaine-1/V5-IA-Prediction.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
@@ -85,7 +85,7 @@ Les pourcentages de l'exemple sont inventés. Voix générée par IA.
 
 ---
 
-## ☐ Lun 21/12 — V6 3 prompts pour ton budget  (`semaine-1/V6-IA-Budget.mp4`)
+## ☐ Dim 20/12 (au lieu du lun 21/12) — V6 3 prompts pour ton budget  (`semaine-1/V6-IA-Budget.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
@@ -103,7 +103,7 @@ Teste ces 3 prompts pour analyser ton budget. N'envoie jamais d'infos bancaires 
 
 ---
 
-## ☐ Mar 22/12 — V7 ETF contre fonds actifs  (`semaine-1/V7-ETF-Fonds-Actifs.mp4`)
+## ☐ Lun 21/12 (au lieu du mar 22/12) — V7 ETF contre fonds actifs  (`semaine-1/V7-ETF-Fonds-Actifs.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```

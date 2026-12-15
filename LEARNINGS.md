@@ -14,14 +14,14 @@
 | Vidéo | Vues | % vue complète | Partages | Notes |
 |---|---|---|---|---|
 
-## Calendrier programmé (TikTok, via Metricool, 20h00 Europe/Paris (choix de Lucas ; Metricool donnait 10h comme créneau le plus fort, à comparer avec les stats))
+## Calendrier de publication (publié par Lucas lui-même sur TikTok et Instagram ; posts Metricool en brouillon, 20h00 Europe/Paris (choix de Lucas ; Metricool donnait 10h comme créneau le plus fort, à comparer avec les stats))
 | Date | Vidéo |
 |---|---|
-| Mer 16/12 | V1 Intérêts composés |
-| Jeu 17/12 | V2 Inflation |
-| Ven 18/12 | V3 Règle de 72 |
-| Sam 19/12 | V4 Frais |
-| Dim 20/12 | V5 IA : prédiction |
-| Lun 21/12 | V6 IA : budget |
-| Mar 22/12 | V7 ETF vs fonds actifs |
+| Mar 15/12 (soir) | V1 Intérêts composés (publiée) |
+| Mer 16/12 | V2 Inflation |
+| Jeu 17/12 | V3 Règle de 72 |
+| Ven 18/12 | V4 Frais |
+| Sam 19/12 | V5 IA : prédiction |
+| Dim 20/12 | V6 IA : budget |
+| Lun 21/12 | V7 ETF vs fonds actifs |
 Vidéos publiées avec la mention « contenu généré par IA » (voix de synthèse). Statistique SPIVA de V7 : dernier chiffre à 15 ans retrouvé = 92 % (rapport 2018) ; valeur actuelle non vérifiée.
