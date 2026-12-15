@@ -116,4 +116,4 @@ Sur 15 ans, la grande majorité des fonds actions américains font moins bien qu
 Frais indicatifs. Contenu éducatif, pas un conseil en investissement.
 #etf #bourse #investir #educationfinanciere
 ```
-⚠️ La voix dit « environ 9 fonds sur 10 » : chiffre à vérifier dans le dernier rapport SPIVA avant de publier (dernier chiffre retrouvé : 92 % à 15 ans, rapport 2018).
+✅ Chiffre vérifié : S&P SPIVA U.S. Scorecard fin 2025, 93 % de l'ensemble des fonds actions US font moins bien que leur indice sur 15 ans (le chiffre exact pour les seuls fonds « large cap » n'a pas pu être lu). La vidéo a été mise à jour pour afficher la source. Remplace le fichier si tu avais déjà téléchargé l'ancien.
