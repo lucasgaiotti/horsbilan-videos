@@ -5,8 +5,8 @@ Fichiers : dossier `semaine-1/` du dépôt horsbilan-videos.
 
 ---
 
-## ☐ Mer 16/12 — V1 Intérêts composés  (`semaine-1/V1-InteretsComposes.mp4`)
-- [ ] TikTok publié  - [ ] Instagram publié
+## ✅ Mar 15/12 au soir (au lieu du mer 16/12) — V1 Intérêts composés  (`semaine-1/V1-InteretsComposes.mp4`)
+Déjà publiée par Lucas. Plateformes à confirmer : - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
 200 €/mois pendant 30 ans = combien ? (hypothèse 7 %/an, rendement non garanti, pas un conseil en investissement) #finance #investir #interetscomposes #educationfinanciere
