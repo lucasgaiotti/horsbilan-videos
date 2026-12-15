@@ -1,0 +1,27 @@
+# Learnings — HorsBilan (à relire au début de chaque semaine)
+
+## Semaine 1 (15/12/2026) — avant publication
+- Aucune donnée historique : compte Metricool créé le 15/12/2026, TikTok seul connecté.
+- Hypothèses à tester : (1) hook chiffré vs hook « peur » (V1/V4 vs V2), (2) IA explicative vs IA pratique (V5 vs V6), (3) formats « à enregistrer » (V3).
+- Métriques à relever après chaque publication (Metricool TikTok) : vues (TKPO07), portée (TKPO11), likes/commentaires/partages, % vue complète (TKPO13), temps moyen regardé (TKPO15), sources (For You TKPO16).
+- Règle de relance : choisir les 2–3 vidéos avec le meilleur % vue complète + partages, les refaire avec un nouvel angle (autre chiffre, autre hook, autre exemple).
+
+## Techniques
+- Projet : /home/user/finance-shorts (Remotion). Rendu avec Chromium préinstallé : `--browser-executable=/opt/pw-browsers/chromium --chrome-mode=chrome-for-testing` (le navigateur Remotion est bloqué par le réseau).
+- Sauvegarde : ce dossier est éphémère. Fichier à garder hors conteneur.
+
+## Résultats (à compléter après publication)
+| Vidéo | Vues | % vue complète | Partages | Notes |
+|---|---|---|---|---|
+
+## Calendrier programmé (TikTok, via Metricool, 10h00 Europe/Paris, créneau le plus fort selon Metricool)
+| Date | Vidéo |
+|---|---|
+| Mer 16/12 | V1 Intérêts composés |
+| Jeu 17/12 | V2 Inflation |
+| Ven 18/12 | V3 Règle de 72 |
+| Sam 19/12 | V4 Frais |
+| Dim 20/12 | V5 IA : prédiction |
+| Lun 21/12 | V6 IA : budget |
+| Mar 22/12 | V7 ETF vs fonds actifs |
+Vidéos publiées avec la mention « contenu généré par IA » (voix de synthèse). Statistique SPIVA de V7 : dernier chiffre à 15 ans retrouvé = 92 % (rapport 2018) ; valeur actuelle non vérifiée.
