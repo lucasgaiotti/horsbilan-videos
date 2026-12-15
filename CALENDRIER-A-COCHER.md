@@ -1,0 +1,119 @@
+# Calendrier de publication — Semaine 1 (HorsBilan)
+
+Publication à **20h00** chaque jour. À chaque fois : cocher « contenu généré par IA » (voix de synthèse) sur TikTok et Instagram.
+Fichiers : dossier `semaine-1/` du dépôt horsbilan-videos.
+
+---
+
+## ☐ Mer 16/12 — V1 Intérêts composés  (`semaine-1/V1-InteretsComposes.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+200 €/mois pendant 30 ans = combien ? (hypothèse 7 %/an, rendement non garanti, pas un conseil en investissement) #finance #investir #interetscomposes #educationfinanciere
+```
+**Instagram**
+```
+200 € par mois pendant 30 ans, ça fait combien ? 📈
+Tu verses 72 000 €… et tu obtiens environ 244 000 €. Le reste, ce sont les intérêts composés.
+Hypothèse : 7 % par an, rendement non garanti. Contenu éducatif, pas un conseil en investissement.
+#finance #investir #interetscomposes #educationfinanciere #epargne
+```
+
+---
+
+## ☐ Jeu 17/12 — V2 Inflation  (`semaine-1/V2-Inflation.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+Ton cash perd de la valeur en silence. (hypothèse : inflation 2 %/an, pas un conseil en investissement) #inflation #epargne #finance #educationfinanciere
+```
+**Instagram**
+```
+100 € sous ton matelas, que valent-ils dans 20 ans ? 💸
+À 2 % d'inflation par an : environ 67 €. Tu perds un tiers de ton pouvoir d'achat sans que ton solde bouge.
+Hypothèse : inflation de 2 % constante. Contenu éducatif, pas un conseil en investissement.
+#inflation #epargne #finance #educationfinanciere
+```
+
+---
+
+## ☐ Ven 18/12 — V3 Règle de 72  (`semaine-1/V3-Regle72.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+Le calcul mental à connaître. Enregistre ! (approximation, rendement non garanti, pas un conseil en investissement) #regle72 #finance #investir #educationfinanciere
+```
+**Instagram**
+```
+Doubler ton argent : combien de temps ? 🧠
+Prends 72 et divise par le taux annuel. À 7 %, ça prend environ 10 ans.
+👉 Enregistre pour t'en souvenir. Approximation, rendement non garanti. Contenu éducatif, pas un conseil en investissement.
+#regle72 #finance #investir #educationfinanciere
+```
+
+---
+
+## ☐ Sam 19/12 — V4 Frais cachés  (`semaine-1/V4-Frais.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+1 % de frais, ça a l'air petit… (hypothèse : 7 % brut vs 6 % net, 200 €/mois sur 30 ans, pas un conseil en investissement) #frais #investissement #finance #educationfinanciere
+```
+**Instagram**
+```
+1 % de frais, ça a l'air petit… 👀
+Sur 200 €/mois pendant 30 ans : environ 244 000 € sans frais, 201 000 € avec 1 % de frais. Soit près de 43 000 € de moins.
+👉 Vérifie tes frais ce soir. Hypothèse : 7 % brut vs 6 % net. Contenu éducatif, pas un conseil en investissement.
+#frais #investissement #finance #educationfinanciere
+```
+
+---
+
+## ☐ Dim 20/12 — V5 Comment ChatGPT écrit  (`semaine-1/V5-IA-Prediction.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+Comment l'IA écrit vraiment (et pourquoi elle se trompe). Les chiffres de l'exemple sont inventés. #ia #chatgpt #intelligenceartificielle #apprendre
+```
+**Instagram**
+```
+ChatGPT ne comprend pas. Il prédit. 🤖
+Il découpe ton texte, choisit le mot le plus probable, puis recommence. Résultat : il vise le plausible, pas le vrai. Vérifie toujours les chiffres.
+Les pourcentages de l'exemple sont inventés. Voix générée par IA.
+#ia #chatgpt #intelligenceartificielle #apprendre
+```
+
+---
+
+## ☐ Lun 21/12 — V6 3 prompts pour ton budget  (`semaine-1/V6-IA-Budget.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+Teste ces 3 prompts pour analyser ton budget. N'envoie jamais d'infos bancaires à une IA. #budget #ia #chatgpt #epargne
+```
+**Instagram**
+```
+3 prompts pour analyser ton budget avec l'IA 💡
+1️⃣ Classe mes dépenses par catégorie
+2️⃣ Repère mes abonnements oubliés
+3️⃣ Propose un plan 50/30/20
+⚠️ N'envoie jamais d'infos bancaires (IBAN, numéros, noms). Enregistre pour le tester ce week-end.
+#budget #ia #chatgpt #epargne
+```
+
+---
+
+## ☐ Mar 22/12 — V7 ETF contre fonds actifs  (`semaine-1/V7-ETF-Fonds-Actifs.mp4`)
+- [ ] TikTok publié  - [ ] Instagram publié
+**TikTok**
+```
+Pourquoi tant de fonds font moins bien que leur indice. (frais indicatifs, pas un conseil en investissement) #etf #bourse #investir #educationfinanciere
+```
+**Instagram**
+```
+Les pros battent le marché ? Rarement. 📊
+Sur 15 ans, la grande majorité des fonds actions américains font moins bien que leur indice, et les frais y sont pour beaucoup. L'ETF : diversifié, peu cher, simple.
+Frais indicatifs. Contenu éducatif, pas un conseil en investissement.
+#etf #bourse #investir #educationfinanciere
+```
+⚠️ La voix dit « environ 9 fonds sur 10 » : chiffre à vérifier dans le dernier rapport SPIVA avant de publier (dernier chiffre retrouvé : 92 % à 15 ans, rapport 2018).
