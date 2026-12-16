@@ -25,3 +25,16 @@
 | Dim 20/12 | V6 IA : budget |
 | Lun 21/12 | V7 ETF vs fonds actifs |
 Vidéos publiées avec la mention « contenu généré par IA » (voix de synthèse). Statistique SPIVA de V7 : dernier chiffre à 15 ans retrouvé = 92 % (rapport 2018) ; valeur actuelle non vérifiée.
+
+## Relevé du 16/12/2026 à 11h17 (Metricool)
+| Plateforme | Vidéo | Publiée | Vues | Portée | Likes | Comm. | Partages | Enreg. | Rétention / % vue complète |
+|---|---|---|---|---|---|---|---|---|---|
+| Instagram (horsbilan07) | V1 Intérêts composés | 15/12 20h09 | 0 | 0 | 0 | 0 | 0 | 0 | non renseigné |
+| TikTok (HorsBilan) | V1 | aucune vidéo remontée par Metricool | – | – | – | – | – | – | – |
+
+Compte TikTok : 0 vidéo, 0 abonné, 0 vue de profil dans Metricool.
+
+Constats (factuels, rien à conclure à ce stade) :
+- Le Reel Instagram de V1 est bien détecté par Metricool, mais ses statistiques sont à 0 environ 15 h après la publication. Probable délai de synchronisation, ou compte encore sans audience ; ne pas en tirer de conclusion.
+- Metricool ne remonte aucune vidéo TikTok : soit le lien TikTok ne synchronise pas encore, soit V1 n'est pas sur TikTok. À confirmer avec Lucas.
+- Pas de comparaison TikTok / Instagram possible pour l'instant.
