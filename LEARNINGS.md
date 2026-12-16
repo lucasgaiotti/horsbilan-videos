@@ -40,3 +40,10 @@ Constats (factuels, rien à conclure à ce stade) :
 - Pas de comparaison TikTok / Instagram possible pour l'instant.
 
 Précision du 16/12 : Lucas confirme avoir publié V1 sur TikTok (compte HorsBilan) le 15/12. Metricool ne la remonte toujours pas (recherche élargie depuis le 01/11 : 0 vidéo). Pistes : synchronisation TikTok lente sur un compte neuf, vidéo encore en vérification ou non publique côté TikTok, connexion TikTok à refaire dans Metricool. À revérifier au relevé du 17/12.
+
+## Stats saisies à la main (capture TikTok, 16/12/2026 17h28) — Metricool ne remonte toujours pas TikTok
+| Plateforme | Vidéo | Vues | J'aime | Commentaires | Partages | % vue complète |
+|---|---|---|---|---|---|---|
+| TikTok | V1 Intérêts composés (publiée le 15/12 au soir, ~21 h) | 595 | 6 | 0 | non visible sur la capture | non visible |
+
+Constats : ≈ 1 % de j'aime par vue (6/595), 0 commentaire. Premier chiffre de référence du compte (le plus haut du compte, qui est neuf). Un seul point de mesure : pas de tendance, pas de comparaison tant que les vidéos suivantes ne sont pas sorties. Pour la suite, relever aussi dans TikTok Studio : temps moyen regardé, % vue complète, partages, enregistrements, sources de trafic.
