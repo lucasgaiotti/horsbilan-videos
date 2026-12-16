@@ -38,3 +38,5 @@ Constats (factuels, rien à conclure à ce stade) :
 - Le Reel Instagram de V1 est bien détecté par Metricool, mais ses statistiques sont à 0 environ 15 h après la publication. Probable délai de synchronisation, ou compte encore sans audience ; ne pas en tirer de conclusion.
 - Metricool ne remonte aucune vidéo TikTok : soit le lien TikTok ne synchronise pas encore, soit V1 n'est pas sur TikTok. À confirmer avec Lucas.
 - Pas de comparaison TikTok / Instagram possible pour l'instant.
+
+Précision du 16/12 : Lucas confirme avoir publié V1 sur TikTok (compte HorsBilan) le 15/12. Metricool ne la remonte toujours pas (recherche élargie depuis le 01/11 : 0 vidéo). Pistes : synchronisation TikTok lente sur un compte neuf, vidéo encore en vérification ou non publique côté TikTok, connexion TikTok à refaire dans Metricool. À revérifier au relevé du 17/12.
