@@ -53,6 +53,10 @@ Prends 72 et divise par le taux annuel. À 7 %, ça prend environ 10 ans.
 
 ---
 
+**Variante V3B** (nouveau début, à tester contre V3) : `semaine-1/V3B-Regle72-Hook.mp4`. Même vidéo, mais l'écran d'ouverture donne le résultat tout de suite (« Ton argent double en 10 ans ») avec le texte visible dès la 1re image. Même description que V3 ; publie l'une ou l'autre, pas les deux le même jour.
+
+---
+
 ## ☐ Ven 18/12 (au lieu du sam 19/12) — V4 Frais cachés  (`semaine-1/V4-Frais.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
