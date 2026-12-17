@@ -72,3 +72,6 @@ Constats :
 - TikTok indique qu'environ 353 des 592 vues de V2 viennent de « programmes de soutien de la plateforme » (coup de pouce aux comptes neufs), pas de la recommandation organique. Il est probable que les ~595 vues de V1 aient la même origine, mais la capture de V1 ne le disait pas : à vérifier dans TikTok Studio.
 - Ne pas lire 590 vues comme une audience acquise : la vraie mesure sera ce que font les vidéos après la fin de ce coup de pouce (et l'évolution des abonnés).
 - Mêmes ordres de grandeur sur V1 et V2 (≈ 595 / 592 vues, 6 / 4 j'aime), 0 commentaire dans les deux cas.
+
+## Note du 17/12/2026 — mail Instagram « professional ad account restricted »
+Lucas a reçu un mail Instagram : le compte pro HorsBilan est restreint pour la **publicité** (aucune pub n'a jamais été lancée, ni par Lucas ni par Claude). Ne concerne pas la publication organique. À faire si Lucas veut un jour booster : demander un réexamen (Instagram > Paramètres > État du compte, ou Meta Business Suite > Qualité du compte). Vérifier que le mail vient bien de facebookmail.com / mail.instagram.com avant de cliquer. Suivre si les stats organiques d'Instagram changent dans les jours qui viennent.
