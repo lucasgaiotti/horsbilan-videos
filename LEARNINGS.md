@@ -47,3 +47,18 @@ Précision du 16/12 : Lucas confirme avoir publié V1 sur TikTok (compte HorsBil
 | TikTok | V1 Intérêts composés (publiée le 15/12 au soir, ~21 h) | 595 | 6 | 0 | non visible sur la capture | non visible |
 
 Constats : ≈ 1 % de j'aime par vue (6/595), 0 commentaire. Premier chiffre de référence du compte (le plus haut du compte, qui est neuf). Un seul point de mesure : pas de tendance, pas de comparaison tant que les vidéos suivantes ne sont pas sorties. Pour la suite, relever aussi dans TikTok Studio : temps moyen regardé, % vue complète, partages, enregistrements, sources de trafic.
+
+## Relevé du 17/12/2026 à 11h17 (Metricool)
+**Instagram (horsbilan07)**
+| Vidéo | Publiée | Vues | Portée | Likes | Comm. | Partages | Enreg. | Tps moyen regardé | % vues > 3 s (view rate) | Skip < 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| V1 Intérêts composés | 15/12 20h09 | 116 | 107 | 1 | 0 | 0 | 1 | 6,0 s | 29,6 % | 70,4 % |
+| V2 Inflation | 16/12 19h25 (≈ 16 h) | 8 | 6 | 0 | 0 | 0 | 0 | 7,1 s | 28,6 % | 71,4 % |
+Rétention (IGRE27) : non renseignée par Metricool.
+
+**TikTok (HorsBilan)** : Metricool ne remonte toujours aucune vidéo (0 vidéo, 0 abonné). Chiffre manuel de V1 relevé par Lucas le 16/12 à 17h28 : 595 vues, 6 j'aime, 0 commentaire. Aucune donnée pour V2 sur TikTok.
+
+Constats (factuels, petit échantillon) :
+- Sur Instagram, environ 70 % des viewers quittent dans les 3 premières secondes sur les deux Reels (70,4 % et 71,4 %) : le hook retient moins de 3 personnes sur 10. Temps moyen regardé de 6 à 7 s sur ~38 s de vidéo.
+- V1 : 595 vues sur TikTok (relevé manuel, 16/12) contre 116 sur Instagram : TikTok porte nettement plus de vues pour l'instant, mais ce sont deux relevés pris à des moments différents, donc comparaison approximative.
+- V2 n'a que ~16 h et 8 vues sur Instagram : trop tôt pour conclure.
