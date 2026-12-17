@@ -62,3 +62,13 @@ Constats (factuels, petit échantillon) :
 - Sur Instagram, environ 70 % des viewers quittent dans les 3 premières secondes sur les deux Reels (70,4 % et 71,4 %) : le hook retient moins de 3 personnes sur 10. Temps moyen regardé de 6 à 7 s sur ~38 s de vidéo.
 - V1 : 595 vues sur TikTok (relevé manuel, 16/12) contre 116 sur Instagram : TikTok porte nettement plus de vues pour l'instant, mais ce sont deux relevés pris à des moments différents, donc comparaison approximative.
 - V2 n'a que ~16 h et 8 vues sur Instagram : trop tôt pour conclure.
+
+## Stats TikTok saisies à la main (capture du 17/12/2026 12h30) — Metricool n'est pas à jour pour TikTok
+| Vidéo | Publiée | Vues | J'aime | Commentaires | Vues « d'encouragement » TikTok |
+|---|---|---|---|---|---|
+| V2 Inflation | 16/12 au soir (~16 h) | 592 | 4 | 0 | ≈ 353 (≈ 60 % des vues) |
+
+Constats :
+- TikTok indique qu'environ 353 des 592 vues de V2 viennent de « programmes de soutien de la plateforme » (coup de pouce aux comptes neufs), pas de la recommandation organique. Il est probable que les ~595 vues de V1 aient la même origine, mais la capture de V1 ne le disait pas : à vérifier dans TikTok Studio.
+- Ne pas lire 590 vues comme une audience acquise : la vraie mesure sera ce que font les vidéos après la fin de ce coup de pouce (et l'évolution des abonnés).
+- Mêmes ordres de grandeur sur V1 et V2 (≈ 595 / 592 vues, 6 / 4 j'aime), 0 commentaire dans les deux cas.
