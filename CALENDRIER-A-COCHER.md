@@ -37,7 +37,7 @@ Hypothèse : inflation de 2 % constante. Contenu éducatif, pas un conseil en in
 
 ---
 
-## ☐ Jeu 17/12 (au lieu du ven 18/12) — V3 Règle de 72  (`semaine-1/V3-Regle72.mp4`)
+## ✅ Jeu 17/12 (au lieu du ven 18/12) — V3 Règle de 72 — publiée en version B (V3B, nouveau début)  (`semaine-1/V3-Regle72.mp4`)
 - [ ] TikTok publié  - [ ] Instagram publié
 **TikTok**
 ```
