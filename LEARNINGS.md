@@ -113,3 +113,6 @@ Constats (un seul relevé, part des vues « soutien plateforme » non vue) :
 - Pays : France 65,5 %, Martinique 5,5 %, La Réunion 5,3 %, Italie 4,1 %, Belgique 3,6 %, États-Unis 2,0 %, Suisse 1,8 %, Allemagne 1,6 %, Royaume-Uni 1,6 %, Espagne 1,5 %, autres 7,5 %. → ~35 % des vues hors France métropolitaine (DOM + étranger) alors que la voix/le contenu sont en français pour la France.
 - Engagement : pic de j'aime à **0:01** (le hook visuel/audio plaît dans la 1re seconde), puis petits pics isolés vers 60-70 % de la vidéo et en fin. Mots des commentaires : pas encore de données.
 - À tester : cibler 25-34 ans, hommes (angle investissement/« 5 secondes »), rester sur des sujets universels francophones (éviter les références trop « France » seulement si on veut garder les DOM/Belgique/Suisse).
+
+## Semaine 2 préparée (18/12) — versions courtes, À RELIRE, rien de planifié
+7 vidéos de 15-20 s (`semaine-2/C1…C7`) : chiffre-choc dès la 1re image (hook « instant »), 1 visuel + 1 punchline + CTA, voix Chatterbox. Hypothèse à tester vs semaine 1 : durée courte → meilleure rétention (V3B : 4,8 s moyen, 2,29 % de vue complète). Calendrier : `CALENDRIER-SEMAINE-2-A-COCHER.md`.
