@@ -105,3 +105,11 @@ Constats (un seul relevé, part des vues « soutien plateforme » non vue) :
 - 2,29 % de vue complète : faible ; la vidéo est longue (39,7 s). À comparer avec V1/V2 quand leurs captures « Spectateurs / Engagement » seront disponibles.
 - Les 4 enregistrements (≈ 0,4 % des vues) et 1 abonné : le CTA « Enregistre » de V3B a eu un effet mesurable, au moins un peu.
 - À relever à la prochaine capture : onglets « Spectateurs » (sources de trafic, part de followers) et « Engagement », qui n'étaient pas sur cette capture.
+
+## Audience TikTok de V3B (captures TikTok Studio, onglets Spectateurs + Engagement, 18/12/2026 17h12)
+- Types de spectateurs : **100 % non-followers, 0 % followers** → toutes les vues viennent de gens qui ne suivent pas le compte (distribution plateforme, pas de la communauté).
+- Sexe : 74 % hommes, 26 % femmes.
+- Âge : 18-24 28 %, **25-34 34 %**, 35-44 16 %, 45-54 11 %, 55+ 11 %.
+- Pays : France 65,5 %, Martinique 5,5 %, La Réunion 5,3 %, Italie 4,1 %, Belgique 3,6 %, États-Unis 2,0 %, Suisse 1,8 %, Allemagne 1,6 %, Royaume-Uni 1,6 %, Espagne 1,5 %, autres 7,5 %. → ~35 % des vues hors France métropolitaine (DOM + étranger) alors que la voix/le contenu sont en français pour la France.
+- Engagement : pic de j'aime à **0:01** (le hook visuel/audio plaît dans la 1re seconde), puis petits pics isolés vers 60-70 % de la vidéo et en fin. Mots des commentaires : pas encore de données.
+- À tester : cibler 25-34 ans, hommes (angle investissement/« 5 secondes »), rester sur des sujets universels francophones (éviter les références trop « France » seulement si on veut garder les DOM/Belgique/Suisse).
