@@ -95,3 +95,13 @@ Constats (petit échantillon : portées de 7 à 107 personnes) :
 - En revanche, V3B a eu plus de portée en 16 h (59) que V2 en 40 h (7) : la distribution varie beaucoup d'une vidéo à l'autre, indépendamment du hook. V2 n'a presque pas été diffusée.
 - Le temps moyen regardé reste autour de 5-7 s sur ~38 s de vidéo pour les trois : la perte se fait au tout début, et le contenu ne semble pas encore le point faible.
 - À tester ensuite : un hook de type question ou chiffre-choc plus court (moins de 2 s de lecture) et une première image différente (visuel graphique plutôt que texte).
+
+## Stats TikTok de V3B (capture TikTok Studio, 18/12/2026 17h10) — Metricool ne remonte toujours pas TikTok
+V3B publiée le 17/12 à 20h04 (≈ 21 h) : **922 vues**, 7 j'aime, 0 commentaire, 0 partage, **4 enregistrements**, temps moyen regardé **4,8 s** (sur 39,7 s ≈ 12 %), **2,29 % ont regardé toute la vidéo**, temps de lecture total 1 h 17 min 48 s, **1 nouvel abonné**.
+
+Constats (un seul relevé, part des vues « soutien plateforme » non vue) :
+- Plus de vues que V1 (595 à ≈ 21 h) et V2 (592 à ≈ 16 h) : 922. Impossible d'attribuer cela au nouveau hook seul (la part de vues de soutien n'est pas connue pour V3B).
+- Le temps moyen regardé (4,8 s) est proche de celui d'Instagram (5,1 s pour V3B) : sur les deux plateformes, les gens partent très tôt.
+- 2,29 % de vue complète : faible ; la vidéo est longue (39,7 s). À comparer avec V1/V2 quand leurs captures « Spectateurs / Engagement » seront disponibles.
+- Les 4 enregistrements (≈ 0,4 % des vues) et 1 abonné : le CTA « Enregistre » de V3B a eu un effet mesurable, au moins un peu.
+- À relever à la prochaine capture : onglets « Spectateurs » (sources de trafic, part de followers) et « Engagement », qui n'étaient pas sur cette capture.
