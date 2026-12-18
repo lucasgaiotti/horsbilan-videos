@@ -78,3 +78,20 @@ Lucas a reçu un mail Instagram : le compte pro HorsBilan est restreint pour la 
 
 ## 17/12/2026 — V3 publiée en version B (test de hook)
 Lucas a publié ce soir **V3B** (début « Ton argent double en 10 ans », texte visible dès la 1re image) à la place de V3 (début « Doubler ton argent : combien de temps ? »). Même description que V3. Hypothèse à tester : un hook qui donne le résultat tout de suite réduit le taux de départ avant 3 s (≈ 70 % sur V1 et V2 sur Instagram). Mesure : IGRE30 (skip rate) et IGRE28 (view rate) de V3B contre V1 (70,4 % / 29,6 %) et V2 (71,4 % / 28,6 %). Publiée sur TikTok et Instagram.
+
+## Relevé du 18/12/2026 à 11h17 (Metricool)
+**Instagram (horsbilan07)**
+| Vidéo | Publiée | Vues | Portée | Likes | Comm. | Partages | Enreg. | Tps moyen regardé | % vues > 3 s | Skip < 3 s |
+|---|---|---|---|---|---|---|---|---|---|---|
+| V1 Intérêts composés | 15/12 20h09 (≈ 63 h) | 116 | 107 | 1 | 0 | 0 | 1 | 6,0 s | 29,6 % | 70,4 % |
+| V2 Inflation | 16/12 19h25 (≈ 40 h) | 9 | 7 | 0 | 0 | 0 | 0 | 6,6 s | 25,0 % | 75,0 % |
+| V3B Règle de 72, nouveau hook | 17/12 19h05 (≈ 16 h) | 63 | 59 | 0 | 0 | 1 | 0 | 5,1 s | 21,1 % | 78,9 % |
+Rétention (IGRE27) : toujours non renseignée par Metricool.
+
+**TikTok (HorsBilan)** : Metricool ne remonte toujours aucune vidéo (0 vidéo, 0 abonné, 0 vue de profil). Dernières données connues par captures de Lucas : V1 595 vues / 6 j'aime (16/12), V2 592 vues / 4 j'aime dont ≈ 353 vues de soutien plateforme (17/12). Rien pour V3B : une capture de TikTok Studio serait utile.
+
+Constats (petit échantillon : portées de 7 à 107 personnes) :
+- Test du hook : V3B (nouveau début) a un taux de départ avant 3 s **plus élevé** (78,9 %) que V1 (70,4 %) et V2 (75,0 %), et son view rate est plus bas (21,1 % contre 25-30 %). L'hypothèse « donner le résultat tout de suite retient mieux » n'est donc **pas confirmée** sur Instagram, mais 59 personnes de portée ne suffisent pas pour trancher.
+- En revanche, V3B a eu plus de portée en 16 h (59) que V2 en 40 h (7) : la distribution varie beaucoup d'une vidéo à l'autre, indépendamment du hook. V2 n'a presque pas été diffusée.
+- Le temps moyen regardé reste autour de 5-7 s sur ~38 s de vidéo pour les trois : la perte se fait au tout début, et le contenu ne semble pas encore le point faible.
+- À tester ensuite : un hook de type question ou chiffre-choc plus court (moins de 2 s de lecture) et une première image différente (visuel graphique plutôt que texte).
