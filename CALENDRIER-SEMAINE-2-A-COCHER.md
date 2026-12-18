@@ -1,92 +1,95 @@
-# Calendrier — Semaine 2 (versions courtes, 15-20 s) — À RELIRE, rien n'est planifié
+# Calendrier — Semaine 2 (7 NOUVEAUX sujets, 18-22 s) — À RELIRE, rien n'est planifié
 
 Publication à **20h00**, du 22 au 28 décembre. Cocher « contenu généré par IA » sur TikTok et Instagram. Fichiers : dossier `semaine-2/`.
-Changements vs semaine 1 : 15-20 s au lieu de 30-40 s, le chiffre-choc apparaît dès la 1re image, un seul visuel + une punchline + CTA. Ordre : les sujets qui ont le mieux marché d'abord.
+Chiffre-choc dès la 1re image, un seul visuel, une punchline, un CTA.
 
 ---
-## ☐ Lun 22/12 — C3 Règle de 72  (`semaine-2/C3-Regle72.mp4`, 19 s)
+## ☐ Lun 22/12 — D2 Perdre 50 % = regagner 100 %  (`semaine-2/D2-Perte-50.mp4`, 19 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-Doubler ton argent : 72 ÷ taux = nombre d'années. Enregistre pour ne pas oublier. (approximation, pas un conseil en investissement) #finance #investir #regle72 #educationfinanciere
+Perdre 50 %, il faut regagner 100 %. Les maths de la perte. Enregistre ! #finance #investir #bourse #educationfinanciere
 ```
 **Instagram**
 ```
-Le calcul de 5 secondes pour savoir en combien d'années ton argent double ⏱️
-72 ÷ taux annuel. À 7 % : ~10 ans. À 10 % : ~7 ans.
-Approximation, rendement non garanti. Contenu éducatif, pas un conseil en investissement.
-#finance #investir #educationfinanciere #epargne
+Perdre 50 % → il faut +100 % pour revenir à zéro. 📉
+-10 % → +11 % · -20 % → +25 % · -50 % → +100 % · -80 % → +400 %
+Calcul : gain = 1 ÷ (1 − perte) − 1. Contenu éducatif, pas un conseil en investissement.
+#finance #investir #bourse #educationfinanciere
 ```
-## ☐ Mar 23/12 — C1 Intérêts composés  (`semaine-2/C1-InteretsComposes.mp4`, 16 s)
+## ☐ Mar 23/12 — D1 Le café à 110 000 €  (`semaine-2/D1-Cafe.mp4`, 20 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-200 €/mois pendant 30 ans = 244 000 € (hypothèse 7 %/an, non garanti, pas un conseil en investissement) #finance #interetscomposes #investir #educationfinanciere
+Ton café du matin (3 €/jour) investi à 7 % = ~110 000 € en 30 ans. (hypothèse, non garanti, pas un conseil) #finance #epargne #investir #educationfinanciere
 ```
 **Instagram**
 ```
-Tu verses 72 000 €. Tu obtiens ~244 000 €. Le reste, c'est le temps. 📈
-Hypothèse : 7 % par an, rendement non garanti. Contenu éducatif, pas un conseil en investissement.
-#finance #interetscomposes #investir #epargne
+3 € par jour = 90 € par mois. Investis à 7 % pendant 30 ans : environ 110 000 € pour 32 400 € versés. ☕
+Hypothèse : 7 %/an constant, hors frais et impôts, rendement non garanti. Contenu éducatif, pas un conseil en investissement.
+#finance #epargne #investir #educationfinanciere
 ```
-## ☐ Mer 24/12 — C4 Frais cachés  (`semaine-2/C4-Frais.mp4`, 17 s)
+## ☐ Mer 24/12 — D3 Épargne de précaution  (`semaine-2/D3-Epargne-Precaution.mp4`, 20 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-1 % de frais = 43 000 € perdus sur 30 ans. Vérifie les tiens. (hypothèse 7 % brut vs 6 %, pas un conseil) #frais #investir #finance #educationfinanciere
+Avant d'investir : 3 à 6 mois de dépenses en épargne de précaution. Enregistre. (repère courant, pas un conseil personnalisé) #epargne #finance #budget #educationfinanciere
 ```
 **Instagram**
 ```
-Un petit 1 % de frais peut te coûter ~43 000 € sur 30 ans. 😬
-200 €/mois, 7 % brut vs 6 % après frais. Enregistre pour vérifier tes frais ce soir.
-Hypothèse pédagogique, rendement non garanti, pas un conseil en investissement.
-#frais #investir #finance #educationfinanciere
+Avant d'investir, ton filet de sécurité : 3 à 6 mois de dépenses. 🛟
+Exemple : 1 500 €/mois → 4 500 à 9 000 €, disponibles tout de suite.
+Repère courant, à adapter à ta situation. Contenu éducatif, pas un conseil personnalisé.
+#epargne #finance #budget #educationfinanciere
 ```
-## ☐ Jeu 25/12 — C2 Inflation  (`semaine-2/C2-Inflation.mp4`, 18 s)
+## ☐ Jeu 25/12 — D4 Règle des 4 % (vivre de ses rentes)  (`semaine-2/D4-Regle-4pct.mp4`, 21 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-100 € aujourd'hui = 67 € dans 20 ans à 2 % d'inflation. (hypothèse, pas un conseil) #inflation #epargne #finance #educationfinanciere
+Vivre de ses rentes : dépenses annuelles × 25 (règle des 4 %). Repère, pas une garantie. #fire #investir #finance #educationfinanciere
 ```
 **Instagram**
 ```
-Ton cash perd un tiers de sa valeur en 20 ans sans que ton solde bouge. 💸
-Hypothèse : inflation de 2 %/an constante. Contenu éducatif, pas un conseil en investissement.
-#inflation #epargne #finance #educationfinanciere
+Combien pour vivre de ses rentes ? 25 × tes dépenses annuelles. 🏝️
+1 000 €/mois → 300 000 € · 1 500 €/mois → 450 000 € · 2 000 €/mois → 600 000 €
+Règle des 4 % : repère issu d'études américaines, non garanti. Contenu éducatif, pas un conseil en investissement.
+#fire #investir #finance #educationfinanciere
 ```
-## ☐ Ven 26/12 — C7 ETF vs fonds actifs  (`semaine-2/C7-ETF-Fonds-Actifs.mp4`, 19 s)
+## ☐ Ven 26/12 — D5 Crédit : 35 % maximum  (`semaine-2/D5-Endettement-35.mp4`, 22 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-Sur 15 ans, ~9 fonds actions US sur 10 font moins bien que leur indice (S&P SPIVA, fin 2025). Pas un conseil. #etf #investir #finance #educationfinanciere
+Crédit immo : mensualité max = 35 % de tes revenus, assurance comprise. Enregistre pour ton projet. #creditimmobilier #immobilier #finance #educationfinanciere
 ```
 **Instagram**
 ```
-Les pros battent le marché ? Rarement. 📊
-Source : S&P SPIVA U.S. Scorecard, fin 2025 (93 % des fonds actions US font moins bien que leur indice sur 15 ans). Frais : ordres de grandeur. Contenu éducatif, pas un conseil en investissement.
-#etf #investir #finance #educationfinanciere
+Crédit immobilier : la banque plafonne à 35 % d'endettement (assurance comprise). 🏠
+2 000 € de revenus → 700 € · 3 000 € → 1 050 € · 4 000 € → 1 400 €
+Recommandation du HCSF, hors dérogations : à vérifier auprès de ta banque. Contenu éducatif.
+#creditimmobilier #immobilier #finance #educationfinanciere
 ```
-## ☐ Sam 27/12 — C5 ChatGPT prédit  (`semaine-2/C5-IA-Prediction.mp4`, 17 s)
+## ☐ Sam 27/12 — D6 Quand l'IA se trompe en finance  (`semaine-2/D6-IA-Erreurs.mp4`, 18 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-ChatGPT ne comprend pas, il prédit le mot suivant. Vérifie toujours les chiffres. #ia #chatgpt #intelligenceartificielle #finance
+L'IA se trompe en finance : chiffres inventés, données périmées, pas ta situation. Demande toujours la source. #ia #chatgpt #finance #intelligenceartificielle
 ```
 **Instagram**
 ```
-ChatGPT ne comprend pas. Il prédit. 🤖
-Il vise le plausible, pas le vrai : vérifie chaque chiffre, surtout en finance. (Exemple illustratif, chiffres inventés.)
-#ia #chatgpt #intelligenceartificielle #finance
+3 pièges de l'IA en finance 🤖 : des chiffres inventés, des données pas à jour, aucune connaissance de ta situation.
+Le réflexe : demander la source, puis la vérifier. Contenu éducatif, pas un conseil financier.
+#ia #chatgpt #finance #intelligenceartificielle
 ```
-## ☐ Dim 28/12 — C6 IA + budget  (`semaine-2/C6-IA-Budget.mp4`, 18 s)
+## ☐ Dim 28/12 — D7 3 prompts pour apprendre la finance  (`semaine-2/D7-IA-Apprendre.mp4`, 18 s)
 - [ ] TikTok  - [ ] Instagram
 **TikTok**
 ```
-3 prompts pour analyser ton budget avec l'IA. Anonymise tes données ! Enregistre pour tester. #ia #budget #chatgpt #finance
+3 prompts pour comprendre la finance avec l'IA. Le meilleur : « explique-moi comme si j'avais 12 ans ». Enregistre ! #ia #chatgpt #finance #apprendre
 ```
 **Instagram**
 ```
-3 prompts pour passer ton budget au crible avec l'IA 🧾
-Ne partage jamais d'infos bancaires : anonymise tout (noms, IBAN, numéros). Exemple : revenu fictif de 2 000 €/mois. Pas un conseil financier.
-#ia #budget #chatgpt #finance
+3 prompts à copier-coller pour comprendre la finance avec l'IA 📚
+1) « Explique-moi comme si j'avais 12 ans » 2) « Donne-moi un exemple chiffré » 3) « Quelles sont les erreurs fréquentes ? »
+Vérifie toujours les réponses. Contenu éducatif, pas un conseil financier.
+#ia #chatgpt #finance #apprendre
 ```

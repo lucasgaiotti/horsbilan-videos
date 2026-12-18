@@ -114,5 +114,6 @@ Constats (un seul relevé, part des vues « soutien plateforme » non vue) :
 - Engagement : pic de j'aime à **0:01** (le hook visuel/audio plaît dans la 1re seconde), puis petits pics isolés vers 60-70 % de la vidéo et en fin. Mots des commentaires : pas encore de données.
 - À tester : cibler 25-34 ans, hommes (angle investissement/« 5 secondes »), rester sur des sujets universels francophones (éviter les références trop « France » seulement si on veut garder les DOM/Belgique/Suisse).
 
-## Semaine 2 préparée (18/12) — versions courtes, À RELIRE, rien de planifié
-7 vidéos de 15-20 s (`semaine-2/C1…C7`) : chiffre-choc dès la 1re image (hook « instant »), 1 visuel + 1 punchline + CTA, voix Chatterbox. Hypothèse à tester vs semaine 1 : durée courte → meilleure rétention (V3B : 4,8 s moyen, 2,29 % de vue complète). Calendrier : `CALENDRIER-SEMAINE-2-A-COCHER.md`.
+## Semaine 2 préparée (18/12) — 7 NOUVEAUX sujets courts, À RELIRE, rien de planifié
+Retour de Lucas : des versions plus courtes des mêmes sujets ne suffisent pas, les gens ne regardent pas ce qu'ils ont déjà vu → 7 sujets inédits (`semaine-2/D1…D7`, 18-22 s) : perte 50 % = +100 %, café 3 €/j = 110 000 €, épargne de précaution, règle des 4 %, endettement 35 %, pièges de l'IA, prompts pour apprendre. Chiffre-choc dès la 1re image. Hypothèse à tester : durée plus courte + sujets neufs → meilleure rétention (V3B : 4,8 s moyen, 2,29 % de vue complète). Calendrier : `CALENDRIER-SEMAINE-2-A-COCHER.md`.
+**Règle apprise : ne pas republier un sujet déjà publié, même raccourci ; varier les sujets.**
