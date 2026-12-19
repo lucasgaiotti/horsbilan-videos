@@ -137,3 +137,7 @@ Enseignements factuels : les Reels n'ont pas bougé depuis hier, les stats Insta
 | V3B | 17/12 20h04 | 925 | 7 | 0 |
 | V4 Frais | 18/12 20h02 | **241** (≈ 20 h 30) | 2 | 0 |
 Constats : V1/V2/V3B n'ont presque plus bougé depuis 24-48 h (V3B 922 → 925, V1 595 → 599, V2 592 → 594) : la distribution TikTok se joue dans les ~24 premières heures. V4 démarre nettement plus bas que V3B (241 vs 922 à ≈ 21 h) ; V3B reste la meilleure, mais ce n'est pas encore attribuable au hook seul (voir stats de soutien plateforme de V2). Description de V4 modifiée par Lucas (« 1 % de frais, ça a l'air petit… »). À relever : onglets Vue d'ensemble de V4 (temps moyen, complétion) pour comparer avec V3B.
+
+## Stats TikTok de V4 Frais (TikTok Studio, 19/12/2026 16h33, ≈ 20 h 30 après publication)
+V4 (40,97 s) : 241 vues, 2 j'aime, 0 commentaire, 0 partage, 0 enregistrement, temps moyen regardé **2,3 s** (V3B : 4,8 s), **0 %** de vue complète (V3B : 2,29 %), temps de lecture total 9 min 56 s (V3B : 1 h 17), 0 nouveau follower.
+Constats : V4 est la plus faible des 4 sur TikTok, avec le temps moyen le plus court (2,3 s, soit environ 6 % de la durée) : le hook « 1 % de frais te coûte 43 000 € » ne retient pas. Courbe : un pic de vues au début puis des vues réparties. Hypothèses à tester (non prouvées) : sujet « frais » moins accrocheur que « doubler son argent » ; vidéo de 41 s trop longue ; description changée par Lucas. → Semaine 2 : vidéos de 18-22 s, hook centré sur un gain/une surprise plutôt qu'une perte abstraite.
