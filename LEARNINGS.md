@@ -117,3 +117,14 @@ Constats (un seul relevé, part des vues « soutien plateforme » non vue) :
 ## Semaine 2 préparée (18/12) — 7 NOUVEAUX sujets courts, À RELIRE, rien de planifié
 Retour de Lucas : des versions plus courtes des mêmes sujets ne suffisent pas, les gens ne regardent pas ce qu'ils ont déjà vu → 7 sujets inédits (`semaine-2/D1…D7`, 18-22 s) : perte 50 % = +100 %, café 3 €/j = 110 000 €, épargne de précaution, règle des 4 %, endettement 35 %, pièges de l'IA, prompts pour apprendre. Chiffre-choc dès la 1re image. Hypothèse à tester : durée plus courte + sujets neufs → meilleure rétention (V3B : 4,8 s moyen, 2,29 % de vue complète). Calendrier : `CALENDRIER-SEMAINE-2-A-COCHER.md`.
 **Règle apprise : ne pas republier un sujet déjà publié, même raccourci ; varier les sujets.**
+
+## Stats du 19/12/2026 (relevé automatique 11h20)
+**Instagram (Reels, Metricool)** — chiffres identiques au relevé précédent :
+| Vidéo | Vues | Portée | Likes | Enreg. | Temps moyen | Skip | View rate |
+|---|---|---|---|---|---|---|---|
+| V1 (15/12) | 116 | 107 | 1 | 1 | 6,0 s | 70,4 % | 29,6 % |
+| V2 (16/12) | 9 | 7 | 0 | 0 | 6,6 s | 75,0 % | 25,0 % |
+| V3B (17/12) | 63 | 59 | 0 | 0 | 5,1 s | 78,9 % | 21,1 % |
+Aucun Reel du 18/12 (V4) remonté : pas encore publié sur Instagram, ou pas encore synchronisé.
+**TikTok** : Metricool ne remonte toujours aucune vidéo (0 ligne). Seules les captures TikTok Studio de Lucas servent (V3B : 922 vues à ≈ 21 h).
+Enseignements factuels : les Reels n'ont pas bougé depuis hier, les stats Instagram sont stables au bout de 2-4 jours ; V3B garde le skip le plus élevé des trois (78,9 %), donc le nouveau hook n'a pas réduit les départs sur Instagram ; V4 trop récente / absente pour conclure.
