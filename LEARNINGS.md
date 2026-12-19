@@ -128,3 +128,12 @@ Retour de Lucas : des versions plus courtes des mêmes sujets ne suffisent pas, 
 Aucun Reel du 18/12 (V4) remonté : pas encore publié sur Instagram, ou pas encore synchronisé.
 **TikTok** : Metricool ne remonte toujours aucune vidéo (0 ligne). Seules les captures TikTok Studio de Lucas servent (V3B : 922 vues à ≈ 21 h).
 Enseignements factuels : les Reels n'ont pas bougé depuis hier, les stats Instagram sont stables au bout de 2-4 jours ; V3B garde le skip le plus élevé des trois (78,9 %), donc le nouveau hook n'a pas réduit les départs sur Instagram ; V4 trop récente / absente pour conclure.
+
+## Stats TikTok — liste « Gérer » (capture de Lucas, 19/12/2026 16h32)
+| Vidéo | Publiée | Vues | J'aime | Comm. |
+|---|---|---|---|---|
+| V1 | 15/12 21h05 | 599 | 6 | 0 |
+| V2 | 16/12 20h26 | 594 | 4 | 0 |
+| V3B | 17/12 20h04 | 925 | 7 | 0 |
+| V4 Frais | 18/12 20h02 | **241** (≈ 20 h 30) | 2 | 0 |
+Constats : V1/V2/V3B n'ont presque plus bougé depuis 24-48 h (V3B 922 → 925, V1 595 → 599, V2 592 → 594) : la distribution TikTok se joue dans les ~24 premières heures. V4 démarre nettement plus bas que V3B (241 vs 922 à ≈ 21 h) ; V3B reste la meilleure, mais ce n'est pas encore attribuable au hook seul (voir stats de soutien plateforme de V2). Description de V4 modifiée par Lucas (« 1 % de frais, ça a l'air petit… »). À relever : onglets Vue d'ensemble de V4 (temps moyen, complétion) pour comparer avec V3B.
