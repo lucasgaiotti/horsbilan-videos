@@ -141,3 +141,15 @@ Constats : V1/V2/V3B n'ont presque plus bougé depuis 24-48 h (V3B 922 → 925, 
 ## Stats TikTok de V4 Frais (TikTok Studio, 19/12/2026 16h33, ≈ 20 h 30 après publication)
 V4 (40,97 s) : 241 vues, 2 j'aime, 0 commentaire, 0 partage, 0 enregistrement, temps moyen regardé **2,3 s** (V3B : 4,8 s), **0 %** de vue complète (V3B : 2,29 %), temps de lecture total 9 min 56 s (V3B : 1 h 17), 0 nouveau follower.
 Constats : V4 est la plus faible des 4 sur TikTok, avec le temps moyen le plus court (2,3 s, soit environ 6 % de la durée) : le hook « 1 % de frais te coûte 43 000 € » ne retient pas. Courbe : un pic de vues au début puis des vues réparties. Hypothèses à tester (non prouvées) : sujet « frais » moins accrocheur que « doubler son argent » ; vidéo de 41 s trop longue ; description changée par Lucas. → Semaine 2 : vidéos de 18-22 s, hook centré sur un gain/une surprise plutôt qu'une perte abstraite.
+
+## Stats du 20/12/2026 (relevé automatique 11h20) — TikTok remonte enfin dans Metricool
+**TikTok (Metricool, TKPO)** : V1 599 vues / 6 j'aime · V2 594 / 4 · V3B 924 / 7 · V4 241 / 2 (0 commentaire, 0 partage partout). Les colonnes temps moyen / complétion restent vides : elles viennent toujours des captures TikTok Studio. Identique aux captures de Lucas du 19/12.
+**Instagram (Reels)** :
+| Vidéo | Vues | Portée | Temps moyen | Skip | View rate |
+|---|---|---|---|---|---|
+| V1 | 116 | 107 | 6,0 s | 70,4 % | 29,6 % |
+| V2 | 9 | 7 | 6,6 s | 75,0 % | 25,0 % |
+| V3B | 73 | 70 | 5,0 s | 76,1 % | 23,9 % |
+| V4 | 11 (≈ 16 h) | 10 | 2,7 s | 81,8 % | 18,2 % |
+Pas de vidéo du 19/12 (V5) remontée sur TikTok ni Instagram à ce stade.
+Enseignements factuels : V4 est la plus faible sur les deux plateformes (TikTok 241 vues, 2,3 s ; Instagram 2,7 s, skip 81,8 %) ; sur Instagram, plus le skip augmente, plus les vues baissent (V1 70 % → 116 vues ; V4 82 % → 11) ; V3B monte lentement (63 → 73 vues). Ces chiffres Instagram de V4 sont très précoces.
