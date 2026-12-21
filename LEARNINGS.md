@@ -153,3 +153,16 @@ Constats : V4 est la plus faible des 4 sur TikTok, avec le temps moyen le plus c
 | V4 | 11 (≈ 16 h) | 10 | 2,7 s | 81,8 % | 18,2 % |
 Pas de vidéo du 19/12 (V5) remontée sur TikTok ni Instagram à ce stade.
 Enseignements factuels : V4 est la plus faible sur les deux plateformes (TikTok 241 vues, 2,3 s ; Instagram 2,7 s, skip 81,8 %) ; sur Instagram, plus le skip augmente, plus les vues baissent (V1 70 % → 116 vues ; V4 82 % → 11) ; V3B monte lentement (63 → 73 vues). Ces chiffres Instagram de V4 sont très précoces.
+
+## Stats du 21/12/2026 (relevé automatique 11h20)
+**TikTok (Metricool)** : inchangé depuis hier — V1 599 · V2 594 · V3B 924 · V4 241 vues. Aucune vidéo du 19/12 (V5) ni du 20/12 (V6) remontée : pas publiées sur TikTok, ou pas encore synchronisées. Temps moyen / complétion : captures TikTok Studio de Lucas uniquement.
+**Instagram (Reels)** :
+| Vidéo | Vues | Portée | Temps moyen | Skip | View rate |
+|---|---|---|---|---|---|
+| V1 | 119 | 107 | 6,7 s | 69,7 % | 30,3 % |
+| V2 | 9 | 7 | 6,6 s | 75,0 % | 25,0 % |
+| V3B | 73 | 70 | 5,0 s | 76,1 % | 23,9 % |
+| V4 | 13 | 12 | 2,5 s | 84,6 % | 15,4 % |
+| V5 (19/12, ≈ 15 h) | 54 | 46 | 3,3 s | 71,7 % | 28,3 % |
+Pas de Reel du 20/12 (V6) remonté.
+Enseignements factuels : V5 (IA/ChatGPT, 6 scènes) a un skip de 71,7 %, proche de V1 et meilleur que V3B/V4 → sujet IA à retester ; V4 reste la plus faible (skip 84,6 %, 13 vues) ; les stats de V1-V3B sont stables. V5 est trop récente pour conclure.
