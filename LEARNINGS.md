@@ -180,3 +180,6 @@ Enseignements factuels : V5 (IA/ChatGPT, 6 scènes) a un skip de 71,7 %, proche 
 | V6 (20/12, ≈ 15 h) | 24 | 23 | 2,4 s | 75,0 % | 25,0 % |
 V7 (21/12) pas encore remontée sur Instagram.
 Enseignements factuels : sur Instagram, V1 reste la meilleure (119 vues, 6,7 s, skip 69,7 %) ; les vidéos plus récentes (V4-V6) ont un temps moyen plus court (2,4-3,3 s) → le début de ces vidéos retient moins que V1/V2 (≈ 6,5 s) ; V6 est trop récente pour conclure.
+
+## Semaine 3 préparée (22/12) — 7 nouveaux sujets (À RELIRE, rien de planifié)
+`semaine-3/E1…E7` (18-22 s) : PEA, assurance-vie, coût d'un crédit de 200 000 €, dette à 8 % vs placement, 3 infos à ne pas donner à l'IA, résumer un contrat avec l'IA, prix de 10 ans d'attente. Mix 4 finance / 2 IA / 1 coût du retard. Les sujets IA (V5 skip 73,7 %) ont mieux retenu que V4 sur Instagram. Calendrier : `CALENDRIER-SEMAINE-3-A-COCHER.md`. À vérifier avant publication : repères fiscaux PEA/assurance-vie (non vérifiés en ligne).
