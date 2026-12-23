@@ -201,3 +201,6 @@ Les 7 sont publiées sur les deux plateformes. Total ≈ 2 593 vues TikTok, 308 
 **Créneau** : tout a été publié vers 19h-21h ; aucune vidéo à 10h, donc pas de comparaison possible. Metricool donne pour TikTok (jeudi) : 10h (1471) > 18h (1378) > 20h (838). À tester : 2-3 vidéos à 18h.
 **Semaine suivante** : hook chiffré dès la 1re image, 18-22 s, un sujet neuf par vidéo, noter les captures TikTok Studio à 24 h (temps moyen, % complet, sources).
 Nouveaux angles préparés (à relire) : F1 (règle de 72 / inflation), F2 (100 000 premiers euros), F3 (IA, réponses différentes) — `NOUVEAUX-ANGLES-A-RELIRE.md`.
+
+## Stats du 23/12/2026 (dernier relevé quotidien)
+Voir le « BILAN SEMAINE 1 » ci-dessus : mêmes relevés Metricool du 23/12 vers 11h15, TikTok et Instagram séparés (view rate Instagram = 100 − skip ; V7 : 9,1 %). Aucune vidéo du 22/12 (semaine 2) remontée à ce moment-là.
