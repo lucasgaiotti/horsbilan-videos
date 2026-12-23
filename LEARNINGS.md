@@ -183,3 +183,21 @@ Enseignements factuels : sur Instagram, V1 reste la meilleure (119 vues, 6,7 s, 
 
 ## Semaine 3 préparée (22/12) — 7 nouveaux sujets (À RELIRE, rien de planifié)
 `semaine-3/E1…E7` (18-22 s) : PEA, assurance-vie, coût d'un crédit de 200 000 €, dette à 8 % vs placement, 3 infos à ne pas donner à l'IA, résumer un contrat avec l'IA, prix de 10 ans d'attente. Mix 4 finance / 2 IA / 1 coût du retard. Les sujets IA (V5 skip 73,7 %) ont mieux retenu que V4 sur Instagram. Calendrier : `CALENDRIER-SEMAINE-3-A-COCHER.md`. À vérifier avant publication : repères fiscaux PEA/assurance-vie (non vérifiés en ligne).
+
+# BILAN SEMAINE 1 (23/12/2026)
+| Vidéo | TikTok vues / j'aime | Instagram vues / temps moyen / skip |
+|---|---|---|
+| V3B Règle de 72 | 930 / 7 | 73 / 5,0 s / 76,1 % |
+| V1 Intérêts composés | 599 / 6 | 119 / 6,7 s / 69,7 % |
+| V2 Inflation | 594 / 4 | 9 / 6,6 s / 75,0 % |
+| V4 Frais | 243 / 2 | 13 / 2,5 s / 84,6 % |
+| V5 IA prédit | 79 / 2 | 58 / 3,2 s / 73,7 % |
+| V6 IA budget | 77 / 2 | 24 / 2,4 s / 75,0 % |
+| V7 ETF | 71 / 1 | 12 / 3,7 s / 90,9 % |
+Les 7 sont publiées sur les deux plateformes. Total ≈ 2 593 vues TikTok, 308 Instagram. 0 commentaire. Portée TikTok, complétion, sources, abonnés : non fournis par Metricool.
+
+**Ce qui marche (petit échantillon)** : calcul simple à retenir (V3B) et question chiffrée sur l'épargne (V1).
+**Ce qui ne marche pas** : skip Instagram 70-91 % partout = le problème principal est le début ; V4 et V7 retiennent le moins. TikTok chute de ≈ 600-900 à ≈ 70-80 vues à partir de V5 : cause inconnue (sujet, sujet IA/ETF, fin d'une poussée de soutien aux nouveaux comptes — V2 avait ≈ 353 vues de soutien sur 592 — ou autre).
+**Créneau** : tout a été publié vers 19h-21h ; aucune vidéo à 10h, donc pas de comparaison possible. Metricool donne pour TikTok (jeudi) : 10h (1471) > 18h (1378) > 20h (838). À tester : 2-3 vidéos à 18h.
+**Semaine suivante** : hook chiffré dès la 1re image, 18-22 s, un sujet neuf par vidéo, noter les captures TikTok Studio à 24 h (temps moyen, % complet, sources).
+Nouveaux angles préparés (à relire) : F1 (règle de 72 / inflation), F2 (100 000 premiers euros), F3 (IA, réponses différentes) — `NOUVEAUX-ANGLES-A-RELIRE.md`.
