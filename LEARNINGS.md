@@ -204,3 +204,13 @@ Nouveaux angles préparés (à relire) : F1 (règle de 72 / inflation), F2 (100 
 
 ## Stats du 23/12/2026 (dernier relevé quotidien)
 Voir le « BILAN SEMAINE 1 » ci-dessus : mêmes relevés Metricool du 23/12 vers 11h15, TikTok et Instagram séparés (view rate Instagram = 100 − skip ; V7 : 9,1 %). Aucune vidéo du 22/12 (semaine 2) remontée à ce moment-là.
+
+## Stats du 24/12/2026
+**TikTok (Metricool)** : aucune vidéo publiée depuis le 22/12 remontée (pas publiées sur TikTok, ou pas encore synchronisées).
+**Instagram (Reels)** :
+| Vidéo | Publiée | Vues | Portée | Temps moyen | Skip | View rate |
+|---|---|---|---|---|---|---|
+| D1 café | 23/12 08h43 | 69 | 61 | 3,5 s | 82,3 % | 17,7 % |
+| D2 perte 50 % | 23/12 19h01 (≈ 16 h) | 28 | 27 | 3,8 s | 63,0 % | 37,0 % |
+D3-D7 pas encore publiées.
+Enseignements factuels : D2 a le skip le plus bas mesuré jusqu'ici (63 %, contre 69,7 % au mieux en semaine 1), mais elle est trop récente pour conclure ; D1 (publiée le matin) a 82,3 % de skip.
