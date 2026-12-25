@@ -214,3 +214,8 @@ Voir le « BILAN SEMAINE 1 » ci-dessus : mêmes relevés Metricool du 23/12 ver
 | D2 perte 50 % | 23/12 19h01 (≈ 16 h) | 28 | 27 | 3,8 s | 63,0 % | 37,0 % |
 D3-D7 pas encore publiées.
 Enseignements factuels : D2 a le skip le plus bas mesuré jusqu'ici (63 %, contre 69,7 % au mieux en semaine 1), mais elle est trop récente pour conclure ; D1 (publiée le matin) a 82,3 % de skip.
+
+## Stats du 25/12/2026
+**TikTok (Metricool)** : toujours aucune vidéo publiée depuis le 22/12 remontée.
+**Instagram (Reels)** : D1 café (23/12 matin) 69 vues, 3,5 s, skip 82,3 %, view rate 17,7 % (inchangé). D2 perte 50 % (23/12 soir) 32 vues, 3,4 s, skip 71,0 %, view rate 29,0 %. Aucune nouvelle vidéo depuis le 23/12 : D3-D7 pas publiées.
+Enseignements factuels : le skip de D2 est passé de 63 % (≈ 16 h) à 71 % (≈ 39 h) : les taux à moins de 24 h sur de petits effectifs ne sont pas fiables ; D2 finit au niveau de V1 (69,7 %), pas mieux.
