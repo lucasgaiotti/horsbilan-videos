@@ -224,3 +224,6 @@ Enseignements factuels : le skip de D2 est passé de 63 % (≈ 16 h) à 71 % (�
 **TikTok (Metricool)** : aucune vidéo depuis le 22/12.
 **Instagram (Reels)** : inchangé depuis le 25/12 — D1 69 vues, skip 82,3 % ; D2 32 vues, skip 71,0 %. Aucune nouvelle publication depuis le 23/12.
 Enseignement factuel : les deux Reels sont stables 2 à 3 jours après publication ; pas de nouvel enseignement sans nouvelle vidéo.
+
+## Stats du 27/12/2026
+**TikTok (Metricool)** : aucune vidéo depuis le 22/12. **Instagram** : inchangé (D1 69 vues, skip 82,3 % ; D2 32 vues, skip 71,0 %). Aucune publication depuis le 23/12, donc pas de nouvel enseignement.
