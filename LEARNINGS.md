@@ -227,3 +227,8 @@ Enseignement factuel : les deux Reels sont stables 2 à 3 jours après publicati
 
 ## Stats du 27/12/2026
 **TikTok (Metricool)** : aucune vidéo depuis le 22/12. **Instagram** : inchangé (D1 69 vues, skip 82,3 % ; D2 32 vues, skip 71,0 %). Aucune publication depuis le 23/12, donc pas de nouvel enseignement.
+
+## Stats du 28/12/2026
+**TikTok (Metricool)** : D1 et D2 (publiées le 23/12) remontent enfin — D1 café 84 vues, 0 j'aime ; D2 perte 50 % 82 vues, 1 j'aime ; 0 commentaire, 0 partage.
+**Instagram (Reels)** : inchangé — D1 69 vues, skip 82,3 % ; D2 32 vues, skip 71,0 %.
+Enseignements factuels : sur TikTok, D1/D2 restent au niveau bas de V5-V7 (71-79 vues au 23/12), malgré des vidéos plus courtes et des sujets neufs : la durée seule n'a pas fait remonter les vues ici. Aucune publication depuis le 23/12.
