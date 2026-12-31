@@ -238,3 +238,6 @@ Enseignements factuels : sur TikTok, D1/D2 restent au niveau bas de V5-V7 (71-79
 
 ## Stats du 30/12/2026
 TikTok et Instagram inchangés depuis le 28/12 (D1 84 / 69 vues, D2 82 / 32). Aucune publication depuis le 23/12.
+
+## Stats du 31/12/2026
+Quasi inchangé : TikTok D1 84 / D2 82 vues ; Instagram D1 69 (skip 82,3 %), D2 33 (skip 71,9 %). Aucune publication depuis le 23/12.
